@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tienda · Erika Creaciones</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Montserrat',sans-serif;color:#2E2A27;background:#FFFFFF}
+a{color:#6E3F82}a:hover{color:#4A2A58}
+img{display:block}
+[hidden]{display:none!important}
+.burger{display:none}
+@media (max-width:760px){
+.hdr{padding:10px 16px!important;gap:12px!important}
+.menu{display:none!important;order:3;width:100%}
+.menu.open{display:flex!important;flex-direction:column;align-items:flex-start;gap:0!important;border-top:1px solid #EAE2DA;padding-top:8px}
+.menu a{font-size:16px!important;padding:12px 0!important;width:100%}
+.burger{display:inline-flex}
+.cartbtn{padding:0 14px!important;margin-left:auto}
+.pad{padding:56px 20px!important}
+.pad2{padding:32px 22px!important}
+.himg{min-height:420px!important}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px!important}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6px!important}
+.stack{grid-template-columns:minmax(0,1fr)!important}
+.stack img,.stack [data-picture-slot]{min-height:220px!important}
+.small-btn{font-size:12px!important;letter-spacing:0.04em!important}
+footer{padding-bottom:84px}
+}
+button{font-family:'Montserrat',sans-serif;cursor:pointer}
+</style>
+</head>
+<body>
+<div style="width:100%;background:#FFFFFF">
+
+<header style="background:#FFFFFF;border-bottom:1px solid #EAE2DA">
+<div class="hdr" style="max-width:1280px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap">
+<a href="index.html" aria-label="Erika Glasinovich, inicio"><img src="img/logo.jpg" alt="Logo Erika Glasinovich" style="width:76px;height:76px;object-fit:contain"></a>
+<nav aria-label="Menú principal" class="menu" style="display:flex;gap:36px;flex-wrap:wrap;align-items:center">
+<a href="index.html" style="font-size:15px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;text-decoration:none;color:#2E2A27;padding:10px 0">Inicio</a>
+<a href="quienes-somos.html" style="font-size:15px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;text-decoration:none;color:#2E2A27;padding:10px 0">Quiénes somos</a>
+<a href="tienda.html" style="font-size:15px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;text-decoration:none;color:#2E2A27;padding:10px 0;border-bottom:2px solid #C79BD6">Tienda</a>
+<a href="contacto.html" style="font-size:15px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;text-decoration:none;color:#2E2A27;padding:10px 0">Contacto</a>
+</nav>
+<a href="contacto.html" class="cartbtn" style="display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;background:#2E2A27;color:#FFFFFF;text-decoration:none;font-size:14px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;border-radius:2px">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7z"></path><path d="M9 7a3 3 0 0 1 6 0"></path></svg>
+<span class="cart-label">Carrito (0)</span></a>
+<button type="button" class="burger" aria-expanded="false" aria-label="Abrir menú" style="align-items:center;justify-content:center;width:48px;height:48px;border:1.5px solid #2E2A27;background:#FFFFFF;color:#2E2A27;border-radius:2px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16"></path><path d="M4 12h16"></path><path d="M4 17h16"></path></svg></button>
+</div>
+</header>
+
+<section style="background:#F6F1EB">
+<div class="pad" style="max-width:1280px;margin:0 auto;padding:72px 32px 56px;display:flex;flex-direction:column;gap:16px">
+<p style="margin:0;font-size:14px;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:#6E3F82">Tienda</p>
+<h1 style="margin:0;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(48px,8.5vw,88px);line-height:0.95">Piezas hechas a mano</h1>
+<p style="margin:0;font-size:20px;font-weight:300;line-height:1.6;color:#4A433E;max-width:640px">Cada pieza es única. Si te gusta un modelo en otro color o tamaño, escríbeme y la hacemos a tu medida.</p>
+</div>
+</section>
+
+<section class="pad" style="max-width:1280px;margin:0 auto;padding:40px 32px 104px">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:36px">
+<div role="group" aria-label="Filtrar por categoría" style="display:flex;gap:10px;flex-wrap:wrap">
+<button type="button" class="chip" data-cat="Todo" aria-pressed="true" style="min-height:46px;padding:0 22px;border:1.5px solid #2E2A27;border-radius:999px;font-size:15px;font-weight:500;background:#2E2A27;color:#FFFFFF">Todo</button>
+<button type="button" class="chip" data-cat="Carteras" aria-pressed="false" style="min-height:46px;padding:0 22px;border:1.5px solid #2E2A27;border-radius:999px;font-size:15px;font-weight:500;background:#FFFFFF;color:#2E2A27">Carteras</button>
+<button type="button" class="chip" data-cat="Mochilas" aria-pressed="false" style="min-height:46px;padding:0 22px;border:1.5px solid #2E2A27;border-radius:999px;font-size:15px;font-weight:500;background:#FFFFFF;color:#2E2A27">Mochilas</button>
+<button type="button" class="chip" data-cat="Bananos" aria-pressed="false" style="min-height:46px;padding:0 22px;border:1.5px solid #2E2A27;border-radius:999px;font-size:15px;font-weight:500;background:#FFFFFF;color:#2E2A27">Bananos</button>
+<button type="button" class="chip" data-cat="Accesorios" aria-pressed="false" style="min-height:46px;padding:0 22px;border:1.5px solid #2E2A27;border-radius:999px;font-size:15px;font-weight:500;background:#FFFFFF;color:#2E2A27">Accesorios</button>
+
+</div>
+<div style="display:flex;align-items:center;gap:12px">
+<label for="orden" style="font-size:15px;font-weight:500">Ordenar por</label>
+<select id="orden" style="min-height:46px;padding:0 14px;border:1.5px solid #CFC5BB;background:#FFFFFF;font-family:'Montserrat',sans-serif;font-size:15px;color:#2E2A27">
+<option>Destacados</option>
+<option>Precio: menor a mayor</option>
+<option>Precio: mayor a menor</option>
+<option>Más nuevos</option>
+</select>
+</div>
+</div>
+<p style="margin:0 0 24px;font-size:15px;color:#5E5650"><span id="conteo">12 productos</span></p>
+<div class="g2" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:36px 28px">
+<article data-cat="Carteras" style="display:flex;flex-direction:column;gap:10px">
+<img src="img/tote-roja.jpg" alt="Tote Aconcagua" style="width:100%;aspect-ratio:4/5;object-fit:cover;background:#F6F1EB">
+<p style="margin:6px 0 0;font-size:13px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:#6E3F82">Carteras</p>
+<h2 style="margin:0;font-size:20px;font-weight:600">Tote Aconcagua</h2>
+<p style="margin:0;font-size:16px;font-weight:300;color:#5E5650">Amplia, para el día a día</p>
+<p style="margin:0;font-size:20px;font-weight:500">$[PRECIO]</p>
+<button type="button" class="small-btn add" style="min-height:50px;border:0;background:#2E2A27;color:#FFFFFF;font-size:14px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;border-radius:2px">Agregar al carrito</button>
+</article>
+<article data-cat="Carteras" style="display:flex;flex-direction:column;gap:10px">
+<img src="img/hobo-negra.jpg" alt="Cartera hobo" style="width:100%;aspect-ratio:4/5;object-fit:cover;background:#F6F1EB">
+<p style="margin:6px 0 0;font-size:13px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:#6E3F82">Carteras</p>
+<h2 style="margin:0;font-size:20px;font-weight:600">Cartera hobo</h2>
+<p style="margin:0;font-size:16px;font-weight:300;color:#5E5650">Suave y espaciosa</p>
+<p style="margin:0;font-size:20px;font-weight:500">$[PRECIO]</p>
+<button type="button" class="small-btn add" style="min-height:50px;border:0;background:#2E2A27;color:#FFFFFF;font-size:14px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;border-radius:2px">Agregar al carrito</button>
+</article>
+<article data-cat="Carteras" style="display:flex;flex-direction:column;gap:10px">
+<img src="img/cartera.jpg" alt="Cartera rectangular" style="width:100%;aspect-ratio:4/5;object-fit:cover;background:#F6F1EB">
+<p style="margin:6px 0 0;font-size:13px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:#6E3F82">Carteras</p>
+<h2 style="margin:0;font-size:20px;font-weight:600">Cartera rectangular</h2>
+<p style="margin:0;font-size:16px;font-weight:300;color:#5E5650">Estructurada, con asas cortas</p>
+<p style="margin:0;font-size:20px;font-weight:500">$[PRECIO]</p>
+<button type="button" class="small-btn add" style="min-height:50px;border:0;background:#2E2A27;color:#FFFFFF;font-size:14px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;border-radius:2px">Agregar al carrito</button>
+</article>
+<article data-cat="Carteras" style="display:flex;flex-direction:column;gap:10px">
+<img src="img/tote-colgada.jpg" alt="Tote clásica" style="width:100%;aspect-ratio:4/5;object-fit:cover;background:#F6F1EB">
+<p style="margin:6px 0 0;font-size:13px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:#6E3F82">Carteras</p>
+<h2 style="margin:0;font-size:20px;font-weight:600">Tote clásica</h2>
+<p style="margin:0;font-size:16px;font-weight:300;color:#5E5650">Con bolsillo frontal</p>
+<p style="margin:0;font-size:20px;font-weight:500">$[PRECIO]</p>
+<button type="button" class="small-btn add" style="min-height:50px;border:0;background:#2E2A27;color:#FFFFFF;font-size:14px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;border-radius:2px">Agregar al carrito</button>
+</article>
+<article data-cat="Carteras" style="display:flex;flex-direction:column;gap:10px">
+<img src="img/set-fucsia.jpg" alt="Set tote y mochila" style="width:100%;aspect-ratio:4/5;object-fit:cover;background:#F6F1EB">
+<p style="margin:6px 0 0;font-size:13px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:#6E3F82">Carteras</p>
+<h2 style="margin:0;font-size:20px;font-weight:600">Set tote y mochila</h2>
+<p style="margin:0;font-size:16px;font-weight:300;color:#5E5650">Cuero grabado color fucsia</p>
+<p style="margin:0;font-size:20px;font-weight:500">$[PRECIO]</p>
+<button type="button" class="small-btn add" style="min-height:50px;border:0;background:#2E2A27;color:#FFFFFF;font-size:14px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;border-radius:2px">Agregar al carrito</button>
+</article>
+<article data-cat="Mochilas" style="display:flex;flex-direction:column;gap:10px">
+<img src="img/mochila.jpg" alt="Mochila urbana" style="width:100%;aspect-ratio:4/5;object-fit:cover;background:#F6F1EB">
+<p style="margin:6px 0 0;font-size:13px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:#6E3F82">Mochilas</p>
+<h2 style="margin:0;font-size:20px;font-weight:600">Mochila urbana</h2>
+<p style="margin:0;font-size:16px;font-weight:300;color:#5E5650">Cierre superior y correas regulables</p>
+<p style="margin:0;font-size:20px;font-weight:500">$[PRECIO]</p>
+<button type="button" class="small-btn add" style="min-height:50px;border:0;background:#2E2A27;color:#FFFFFF;font-size:14px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;border-radius:2px">Agregar al carrito</button>
+</article>
+<article data-cat="Mochilas" style="display:flex;flex-direction:column;gap:10px">
+<img src="img/mochila2.jpg" alt="Mochila clásica" style="width:100%;aspect-ratio:4/5;object-fit:cover;background:#F6F1EB">
+<p style="margin:6px 0 0;font-size:13px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:#6E3F82">Mochilas</p>
+<h2 style="margin:0;font-size:20px;font-weight:600">Mochila clásica</h2>
+<p style="margin:0;font-size:16px;font-weight:300;color:#5E5650">Bolsillo frontal con cierre</p>
+<p style="margin:0;font-size:20px;font-weight:500">$[PRECIO]</p>
+<button type="button" class="small-btn add" style="min-height:50px;border:0;background:#2E2A27;color:#FFFFFF;font-size:14px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;border-radius:2px">Agregar al carrito</button>
+</article>
+<article data-cat="Mochilas" style="display:flex;flex-direction:column;gap:10px">
+<img src="img/mochila-tri.jpg" alt="Mochila triangular" style="width:100%;aspect-ratio:4/5;object-fit:cover;background:#F6F1EB">
+<p style="margin:6px 0 0;font-size:13px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:#6E3F82">Mochilas</p>
+<h2 style="margin:0;font-size:20px;font-weight:600">Mochila triangular</h2>
+<p style="margin:0;font-size:16px;font-weight:300;color:#5E5650">Una correa, liviana y cómoda</p>
+<p style="margin:0;font-size:20px;font-weight:500">$[PRECIO]</p>
+<button type="button" class="small-btn add" style="min-height:50px;border:0;background:#2E2A27;color:#FFFFFF;font-size:14px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;border-radius:2px">Agregar al carrito</button>
+</article>
+<article data-cat="Mochilas" style="display:flex;flex-direction:column;gap:10px">
+<img src="img/hero.jpg" alt="Mochila triangular café" style="width:100%;aspect-ratio:4/5;object-fit:cover;background:#F6F1EB">
+<p style="margin:6px 0 0;font-size:13px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:#6E3F82">Mochilas</p>
+<h2 style="margin:0;font-size:20px;font-weight:600">Mochila triangular café</h2>
+<p style="margin:0;font-size:16px;font-weight:300;color:#5E5650">Cuero envejecido</p>
+<p style="margin:0;font-size:20px;font-weight:500">$[PRECIO]</p>
+<button type="button" class="small-btn add" style="min-height:50px;border:0;background:#2E2A27;color:#FFFFFF;font-size:14px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;border-radius:2px">Agregar al carrito</button>
+</article>
+<article data-cat="Bananos" style="display:flex;flex-direction:column;gap:10px">
+<img src="img/banano.jpg" alt="Banano de cuero" style="width:100%;aspect-ratio:4/5;object-fit:cover;background:#F6F1EB">
+<p style="margin:6px 0 0;font-size:13px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:#6E3F82">Bananos</p>
+<h2 style="margin:0;font-size:20px;font-weight:600">Banano de cuero</h2>
+<p style="margin:0;font-size:16px;font-weight:300;color:#5E5650">Práctico y exclusivo</p>
+<p style="margin:0;font-size:20px;font-weight:500">$[PRECIO]</p>
+<button type="button" class="small-btn add" style="min-height:50px;border:0;background:#2E2A27;color:#FFFFFF;font-size:14px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;border-radius:2px">Agregar al carrito</button>
+</article>
+<article data-cat="Accesorios" style="display:flex;flex-direction:column;gap:10px">
+<img src="img/sobre.jpg" alt="Sobre de cuero" style="width:100%;aspect-ratio:4/5;object-fit:cover;background:#F6F1EB">
+<p style="margin:6px 0 0;font-size:13px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:#6E3F82">Accesorios</p>
+<h2 style="margin:0;font-size:20px;font-weight:600">Sobre de cuero</h2>
+<p style="margin:0;font-size:16px;font-weight:300;color:#5E5650">Para documentos o notebook</p>
+<p style="margin:0;font-size:20px;font-weight:500">$[PRECIO]</p>
+<button type="button" class="small-btn add" style="min-height:50px;border:0;background:#2E2A27;color:#FFFFFF;font-size:14px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;border-radius:2px">Agregar al carrito</button>
+</article>
+<article data-cat="Accesorios" style="display:flex;flex-direction:column;gap:10px">
+<img src="img/detalle.jpg" alt="Billetera con cierre" style="width:100%;aspect-ratio:4/5;object-fit:cover;background:#F6F1EB">
+<p style="margin:6px 0 0;font-size:13px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:#6E3F82">Accesorios</p>
+<h2 style="margin:0;font-size:20px;font-weight:600">Billetera con cierre</h2>
+<p style="margin:0;font-size:16px;font-weight:300;color:#5E5650">Con broche y cierre metálico</p>
+<p style="margin:0;font-size:20px;font-weight:500">$[PRECIO]</p>
+<button type="button" class="small-btn add" style="min-height:50px;border:0;background:#2E2A27;color:#FFFFFF;font-size:14px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;border-radius:2px">Agregar al carrito</button>
+</article>
+
+</div>
+</section>
+
+<section style="max-width:1280px;margin:0 auto;padding:0 32px 104px">
+<div class="pad2" style="background:#EFE3F3;padding:56px 48px;display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap">
+<div style="display:flex;flex-direction:column;gap:10px;max-width:640px">
+<h2 style="margin:0;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(34px,5.5vw,52px);line-height:1">¿No encuentras lo que buscas?</h2>
+<p style="margin:0;font-size:19px;font-weight:300;line-height:1.6;color:#3D3631">Diseñamos tu cartera a pedido: tú eliges el modelo, el color del cuero y los detalles.</p>
+</div>
+<a href="contacto.html" style="display:inline-flex;align-items:center;min-height:56px;padding:0 32px;background:#2E2A27;color:#FFFFFF;text-decoration:none;font-size:15px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;border-radius:2px">Pedir una pieza a medida</a>
+</div>
+</section>
+
+<section aria-label="Compra segura" style="border-top:1px solid #EAE2DA">
+<div class="pad" style="max-width:1280px;margin:0 auto;padding:56px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="margin:0;font-size:18px;font-weight:600">Envíos a todo Chile</h3>
+<p style="margin:0;font-size:16px;font-weight:300;line-height:1.6;color:#5E5650">Los plazos dependen de tu ubicación y de la empresa de transporte que elijas. [EMPRESAS Y DESCUENTOS DE ENVÍO]</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="margin:0;font-size:18px;font-weight:600">Paga como prefieras</h3>
+<p style="margin:0;font-size:16px;font-weight:300;line-height:1.6;color:#5E5650">Precios en pesos chilenos, IVA incluido. Tarjetas de crédito y débito con Webpay, o transferencia.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="margin:0;font-size:18px;font-weight:600">Cambios y devoluciones</h3>
+<p style="margin:0;font-size:16px;font-weight:300;line-height:1.6;color:#5E5650">Tienes 7 días desde que recibes tu compra. Las piezas hechas a medida solo se cambian por defecto de fabricación.</p>
+<a href="politicas.html#devoluciones" style="font-size:15px;font-weight:600">Ver la política completa</a>
+</div>
+</div>
+</section>
+
+<footer style="background:#2E2A27;color:#FFFFFF">
+<div class="pad" style="max-width:1280px;margin:0 auto;padding:72px 32px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:40px">
+<div style="display:flex;flex-direction:column;gap:14px">
+<p style="margin:0;font-family:'Great Vibes',cursive;font-size:44px;line-height:1">Erika Glasinovich</p>
+<p style="margin:0;font-size:15px;font-weight:300;line-height:1.6;color:#E3DCD5">Carteras y accesorios de cuero 100% natural, hechos a mano en Villa Alemana, Región de Valparaíso.</p>
+</div>
+<nav aria-label="Menú del pie" style="display:flex;flex-direction:column;gap:12px">
+<p style="margin:0;font-size:13px;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:#C79BD6">Menú</p>
+<a href="index.html" style="color:#FFFFFF;text-decoration:none;font-size:16px">Inicio</a>
+<a href="quienes-somos.html" style="color:#FFFFFF;text-decoration:none;font-size:16px">Quiénes somos</a>
+<a href="tienda.html" style="color:#FFFFFF;text-decoration:none;font-size:16px">Tienda</a>
+<a href="contacto.html" style="color:#FFFFFF;text-decoration:none;font-size:16px">Contacto</a>
+</nav>
+<div style="display:flex;flex-direction:column;gap:12px">
+<p style="margin:0;font-size:13px;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:#C79BD6">Contacto</p>
+<a href="https://wa.me/56994994468" style="color:#FFFFFF;font-size:16px">WhatsApp +56 9 9499 4468</a>
+<a href="mailto:cueroserikaglasinovich@gmail.com" style="color:#FFFFFF;font-size:16px;overflow-wrap:anywhere">cueroserikaglasinovich@gmail.com</a>
+<a href="https://www.instagram.com/eg.erikacreaciones/" style="color:#FFFFFF;font-size:16px">Instagram @eg.erikacreaciones</a>
+<a href="https://www.facebook.com/eg.erikacreaciones" style="color:#FFFFFF;font-size:16px">Facebook eg.erikacreaciones</a>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px">
+<p style="margin:0;font-size:13px;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:#C79BD6">Ayuda</p>
+<a href="contacto.html" style="color:#FFFFFF;text-decoration:none;font-size:16px">Preguntas frecuentes</a>
+<a href="politicas.html#devoluciones" style="color:#FFFFFF;text-decoration:none;font-size:16px">Cambios y devoluciones</a>
+<a href="politicas.html#terminos" style="color:#FFFFFF;text-decoration:none;font-size:16px">Términos y condiciones</a>
+</div>
+</div>
+<p style="margin:0;padding:20px 32px 32px;text-align:center;font-size:13px;color:#C9C0B8;border-top:1px solid #4A433E">© 2027 Erika Creaciones · www.erikaglasinovich.com</p>
+<a href="https://wa.me/56994994468" aria-label="Escríbeme por WhatsApp" style="position:fixed;right:24px;bottom:24px;z-index:20;width:64px;height:64px;border-radius:50%;background:#2E2A27;color:#FFFFFF;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,0.25)"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6L4 20z"></path></svg></a>
+</footer>
+
+</div>
+<script>
+document.querySelectorAll('.burger').forEach(function(b){b.addEventListener('click',function(){var m=document.querySelector('.menu');var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});});
+</script>
+<script>
+var cart=0;
+document.querySelectorAll('.add').forEach(function(btn){btn.addEventListener('click',function(){cart++;document.querySelectorAll('.cart-label').forEach(function(l){l.textContent='Carrito ('+cart+')';});});});
+document.querySelectorAll('.chip').forEach(function(ch){ch.addEventListener('click',function(){var c=ch.dataset.cat,n=0;
+document.querySelectorAll('.chip').forEach(function(o){var on=o===ch;o.setAttribute('aria-pressed',on?'true':'false');o.style.background=on?'#2E2A27':'#FFFFFF';o.style.color=on?'#FFFFFF':'#2E2A27';});
+document.querySelectorAll('article[data-cat]').forEach(function(a){var show=c==='Todo'||a.dataset.cat===c;a.hidden=!show;if(show)n++;});
+document.getElementById('conteo').textContent=n+(n===1?' producto':' productos');});});
+</script>
+</body>
+</html>
