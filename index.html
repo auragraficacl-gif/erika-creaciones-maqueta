@@ -19,7 +19,7 @@ img{display:block}
 .menu.open{display:flex!important;flex-direction:column;align-items:flex-start;gap:0!important;border-top:1px solid #EAE2DA;padding-top:8px}
 .menu a{font-size:16px!important;padding:12px 0!important;width:100%}
 .burger{display:inline-flex}
-.cartbtn{padding:0 14px!important;margin-left:auto}
+.cartbtn{margin-left:auto}
 .pad{padding:56px 20px!important}
 .pad2{padding:32px 22px!important}
 .himg{min-height:420px!important}
@@ -44,9 +44,7 @@ footer{padding-bottom:84px}
 <a href="tienda.html" style="font-size:15px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;text-decoration:none;color:#2E2A27;padding:10px 0">Tienda</a>
 <a href="contacto.html" style="font-size:15px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;text-decoration:none;color:#2E2A27;padding:10px 0">Contacto</a>
 </nav>
-<a href="contacto.html" class="cartbtn" style="display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;background:#2E2A27;color:#FFFFFF;text-decoration:none;font-size:14px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;border-radius:2px">
-<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7z"></path><path d="M9 7a3 3 0 0 1 6 0"></path></svg>
-Carrito (0)</a>
+<a href="contacto.html" class="cartbtn" aria-label="Ver bolsa de compras" title="Bolsa de compras" style="position:relative;display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;color:#2E2A27;text-decoration:none"><svg aria-hidden="true" width="32" height="32" style="flex-shrink:0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 12.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8z"></path><path d="M9 8V6.5a3 3 0 0 1 6 0V8"></path></svg><span class="cart-count" style="position:absolute;top:5px;right:1px;min-width:18px;height:18px;padding:0 4px;border-radius:9px;box-sizing:border-box;background:#6E3F82;color:#FFFFFF;font-size:11px;font-weight:600;line-height:18px;text-align:center;letter-spacing:0">0</span></a>
 <button type="button" class="burger" aria-expanded="false" aria-label="Abrir menú" style="align-items:center;justify-content:center;width:48px;height:48px;border:1.5px solid #2E2A27;background:#FFFFFF;color:#2E2A27;border-radius:2px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16"></path><path d="M4 12h16"></path><path d="M4 17h16"></path></svg></button>
 </div>
 </header>
